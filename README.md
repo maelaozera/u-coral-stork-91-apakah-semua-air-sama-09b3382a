@@ -1,6 +1,6 @@
 [![Apakah semua air sama?](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a.svg)](https://make.fun/c/u-coral-stork-91-apakah-semua-air-sama-09b3382a)
-[![Rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/maelaozera/apakah-semua-air-sama-20261203/rank.svg)](https://make.fun/c/u-coral-stork-91-apakah-semua-air-sama-09b3382a)
-[![Reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/maelaozera/apakah-semua-air-sama-20261203/reward.svg)](https://make.fun/c/u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/maelaozera/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rank.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/maelaozera/u-coral-stork-91-apakah-semua-air-sama-09b3382a/reward.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-apakah-semua-air-sama-09b3382a)
 
 # Apakah semua air sama?
 

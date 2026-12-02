@@ -41,6 +41,11 @@ function validateAnswer(answer: string): void {
   if (answer.trim().length === 0) {
     throw new Error("Answer must not be only white space.");
   }
+  // On-topic gate: the line must answer the question outright
+  // ("Tidak") instead of merely describing water.
+  if (!answer.startsWith("Tidak")) {
+    throw new Error("Answer must answer the question directly.");
+  }
 }
 
 validateAnswer(ANSWER);
